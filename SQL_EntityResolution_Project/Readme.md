@@ -1,5 +1,8 @@
 📌 Overview
 
+This is the explanation video how did i solved this exercise 
+https://drive.google.com/file/d/16N5jdVgblJl5MOLGMHqeKKtjz8BPALCX/view?usp=drive_link
+
 This project demonstrates how to solve an Entity Resolution (Record Linkage) problem using SQL and data normalization techniques. Entity Resolution is the process of identifying which records from different datasets refer to the same real-world entity, even when the data contains inconsistencies such as spelling variations, missing fields, or formatting differences.
 
 I designed this project to showcase my skills in SQL, data quality checks, normalization, and fuzzy matching.
